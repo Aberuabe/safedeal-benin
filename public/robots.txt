@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /checkout/
+Disallow: /success/
+Disallow: /success-payment/
+Disallow: /api/
+
+Sitemap: https://${process.env.BETTER_AUTH_URL}/sitemap.xml

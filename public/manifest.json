@@ -1,0 +1,17 @@
+{
+  "name": "Safe-Deal Bénin",
+  "short_name": "Safe-Deal",
+  "description": "Tiers de confiance pour sécuriser vos transactions MoMo au Bénin.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
